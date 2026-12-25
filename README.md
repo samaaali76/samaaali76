@@ -10,14 +10,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=C4B5FD&center=true&vCenter=true&width=720&lines=Building+ideas+into+useful+software;Exploring+AI%2C+Mobile+%26+Full-Stack+Development;Learning%2C+creating%2C+and+shipping+one+project+at+a+time" alt="Typing introduction" />
 
-  <br />
-
-  <a href="https://github.com/samaaali76">
-    <img src="https://komarev.com/ghpvc/?username=samaaali76&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views" />
-  </a>
-  <a href="https://github.com/samaaali76?tab=followers">
-    <img src="https://img.shields.io/github/followers/samaaali76?style=flat-square&color=a78bfa&labelColor=0b0618&label=Followers" alt="GitHub followers" />
-  </a>
+  
 
 </div>
 
